@@ -24,7 +24,7 @@ Push the latest tag:
 
 Push the versioned tag:
 
-`docker push <dockerhub-username>/intent-classifier:v1`
+  - docker push <dockerhub-username>/intent-classifier:v1
 
 5. Verify the Image
 docker pull <dockerhub-username>/intent-classifier:latest

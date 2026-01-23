@@ -18,6 +18,7 @@
 - Build the image locally
 - Tag the image
 - Push to ECR/GCR/Docker Hub
+- docker runs the container with Layers
 
 ### Create Kubernetes Deployment manifest
 

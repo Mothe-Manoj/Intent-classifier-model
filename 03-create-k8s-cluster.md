@@ -74,6 +74,6 @@ If you want, I can also share
     - For different teams different namespaces are created 
     - And access to the user is provided by RBAC roles
     - For every namespaces they will allocate Resource Quota to retrict the Cost
-    - Using resource Requests and Limits
+    - Using resource Requests and Limits.
 
 

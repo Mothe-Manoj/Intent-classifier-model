@@ -68,3 +68,12 @@ If you want, I can also share
 **• a clean eksctl YAML config file**,  
 **• a version for private clusters**, or  
 **• a production-ready node group setup.**
+
+## 6. How K8s shared in an organisation
+
+    - For different teams different namespaces are created 
+    - And access to the user is provided by RBAC roles
+    - For every namespaces they will allocate Resource Quota to retrict the Cost
+    - Using resource Requests and Limits
+
+

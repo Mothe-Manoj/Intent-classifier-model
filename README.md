@@ -27,3 +27,9 @@ This small project demonstrates:
         "intent": "complaint",
         "probabilities": {"complaint": 0.85, "question": 0.05, ...}
     }
+
+
+## Release Binaries
+1. Create the release bainary of model in Github, this will happen in real world applications
+2. Attach the model.pkl file and publsih it
+3. It will create binary copy the link and paste in inferenceService manifest file

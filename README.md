@@ -1,4 +1,4 @@
-# Intent Classifier Model
+# Intent Classifier Model steps
 
 This small project demonstrates:
 - Training a tiny text classifier.

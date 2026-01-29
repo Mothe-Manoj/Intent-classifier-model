@@ -42,7 +42,7 @@ spec:
     model:
       modelFormat:
         name: sklearn
-      storageUri: "<downloadable location>"
+      storageUri: "https://github.com/Mothe-Manoj/Intent-classifier-model/releases/download/kserve/intent_model.pkl"
       resources:
         requests:
           cpu: "100m"
@@ -55,10 +55,27 @@ EOF
 kubectl get inferenceservice intent-classifier -n intent
 ```
 
+### check the logs of kserve 
+
+``` 
+kubectl get pods -n kserve 
+```
+``` 
+kubectl logs  -n kserve 
+```
+### Verify HPA nad SVC
+
+``` 
+kubectl get horizontalpodautoscalers.autoscaling -n intent 
+```
+``` 
+kubectl get svc -n intent
+```
+
 ### Port-forward to access the model
 
 ```
-kubectl -n ml port-forward svc/<svc-name> 8080:80
+kubectl -n intent port-forward svc/intent-classifier-predictor 8080:80
 ```
 
 ### Inference the Model
